@@ -1,5 +1,5 @@
 Welcome to the AngularBasicProject wiki!
-	**Topics Covering Inside this Project**
+	**Topics Included Inside this Project**
 1)Introduction to HTML, CSS 
     JavaScript basics
     Variable/Function declarations
