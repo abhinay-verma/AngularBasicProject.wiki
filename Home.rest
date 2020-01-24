@@ -54,5 +54,6 @@ Welcome to the AngularBasicProject wiki!
    HttpClient/Http
    Pipes
    Error Handling
-12)Karma Testing  -- How to write unit test cases
+12)Karma Testing  
+   How to write unit test cases
 
